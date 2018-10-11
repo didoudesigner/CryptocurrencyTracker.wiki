@@ -1,5 +1,6 @@
 # Cryptocurrency tracker API
 **Under construction**
+
 Cryptocurrency tracker API, is basically an API that tracks the currency market changes.
 ## Project plans
 As a first step, we're creating the Restful-API with JSON responses. to get the cryptocurrency market state. with illimited requests for *free* for 20 cryptocurrencies.
